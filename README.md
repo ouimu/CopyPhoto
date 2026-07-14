@@ -42,6 +42,18 @@ Skipped, failed, cancelled, or unverified items are retained at the source.
 
 Public distribution still requires Developer ID signing, notarization, stapling, and clean-Mac Gatekeeper validation. The included local artifacts are development builds unless signed and notarized by the product owner.
 
+## Download
+
+Download the latest development build from GitHub:
+
+- [Download CopyPhoto.zip](https://github.com/ouimu/CopyPhoto/releases/latest/download/CopyPhoto.zip)
+- [Download CopyPhoto.dmg](https://github.com/ouimu/CopyPhoto/releases/latest/download/CopyPhoto.dmg)
+- [SHA-256 checksums](https://github.com/ouimu/CopyPhoto/releases/latest/download/SHA256SUMS.txt)
+
+The `.zip` contains `CopyPhoto.app` directly. The `.dmg` provides the standard drag-to-Applications installer layout.
+
+These artifacts are development builds unless a release explicitly says it is Developer ID signed and notarized. If macOS Gatekeeper blocks a development build, open it only if you trust the source and understand the unsigned-build warning.
+
 ## How To Use
 
 1. Open CopyPhoto.

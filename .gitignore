@@ -1,7 +1,10 @@
 .DS_Store
 .build/
 .build-release/
-dist/
+dist/*
+!dist/CopyPhoto.dmg
+!dist/CopyPhoto.zip
+!dist/SHA256SUMS.txt
 *.xcuserstate
 *.xcuserdata/
 DerivedData/
