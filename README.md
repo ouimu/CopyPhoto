@@ -46,9 +46,9 @@ Public distribution still requires Developer ID signing, notarization, stapling,
 
 Download the latest development build from GitHub:
 
-- [Download CopyPhoto.zip](https://github.com/ouimu/CopyPhoto/releases/latest/download/CopyPhoto.zip)
-- [Download CopyPhoto.dmg](https://github.com/ouimu/CopyPhoto/releases/latest/download/CopyPhoto.dmg)
-- [SHA-256 checksums](https://github.com/ouimu/CopyPhoto/releases/latest/download/SHA256SUMS.txt)
+- [Download CopyPhoto.zip](https://github.com/ouimu/CopyPhoto/releases/download/v0.1.0-dev/CopyPhoto.zip)
+- [Download CopyPhoto.dmg](https://github.com/ouimu/CopyPhoto/releases/download/v0.1.0-dev/CopyPhoto.dmg)
+- [SHA-256 checksums](https://github.com/ouimu/CopyPhoto/releases/download/v0.1.0-dev/SHA256SUMS.txt)
 
 The `.zip` contains `CopyPhoto.app` directly. The `.dmg` provides the standard drag-to-Applications installer layout.
 
