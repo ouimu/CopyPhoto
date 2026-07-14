@@ -1,0 +1,8 @@
+.DS_Store
+.build/
+.build-release/
+dist/
+*.xcuserstate
+*.xcuserdata/
+DerivedData/
+Package.resolved
